@@ -1,0 +1,8 @@
+{
+  "title": "SourceBox - INTERLOPER Inspired",
+  "type": "entity",
+  "tags": ["fun", "build"],
+  "ignore": ["*.psd", "*.blend", "*.xcf", "*.kra"],
+  "version": "1.4.0",
+  "description": "INTERLOPER-inspired SourceBox entity with adaptive anomaly phases, dynamic glitch visuals, gaze horror, weapon-hit scare, PULL, Void HUD and Resonance Pulse."
+}
